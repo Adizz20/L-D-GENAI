@@ -1,0 +1,25 @@
+{
+  "name": "ai-smart-expense-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Assignment 05 — AI Smart Expense Assistant (LangChain custom tools over deterministic INR budget logic)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "report": "node scripts/report.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.3",
+    "@langchain/google": "^0.2.19",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "langchain": "^1.6.11",
+    "zod": "^4.6.7"
+  }
+}
